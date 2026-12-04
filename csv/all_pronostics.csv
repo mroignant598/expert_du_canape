@@ -58300,3 +58300,84 @@ id,participant_id,participant_nom,equipe_domicile,equipe_exterieure,score_domici
 60613,5,Cédric,OGC Nice,ESTAC Troyes,2,0,13169,12,2026-2027,,Ligue 1
 60614,5,Cédric,Paris Saint Germain,FC Lorient,3,0,13170,12,2026-2027,,Ligue 1
 60615,5,Cédric,Toulouse FC,Stade Rennais,1,1,13666,12,2026-2027,,Ligue 1
+60616,10,Kévin,FC Annecy,Montpellier HSC,2,1,13439,11,2026-2027,,Ligue 2
+60617,10,Kévin,Grenoble Foot 38,Dijon FCO,1,1,13440,11,2026-2027,,Ligue 2
+60618,10,Kévin,En Avant de Guingamp,AS Saint-Etienne,0,2,13441,11,2026-2027,,Ligue 2
+60619,10,Kévin,Stade Lavallois Mayenne FC,US Boulogne Côte d'Opale,1,1,13442,11,2026-2027,,Ligue 2
+60620,10,Kévin,FC Metz,Pau FC,2,1,13443,11,2026-2027,,Ligue 2
+60621,10,Kévin,FC Nantes,Clermont Foot 63,2,0,13444,11,2026-2027,,Ligue 2
+60622,10,Kévin,Red Star FC 93,AS Nancy Lorraine,2,1,13445,11,2026-2027,,Ligue 2
+60623,10,Kévin,Stade de Reims,FC Sochaux-Montbéliard,1,1,13446,11,2026-2027,,Ligue 2
+60624,10,Kévin,Rodez Aveyron Football,USL Dunkerque,1,2,13447,11,2026-2027,,Ligue 2
+60625,10,Kévin,FC Annecy,Stade Lavallois Mayenne FC,2,0,13466,14,2026-2027,,Ligue 2
+60626,10,Kévin,US Boulogne Côte d'Opale,Pau FC,1,1,13467,14,2026-2027,,Ligue 2
+60627,10,Kévin,Clermont Foot 63,FC Metz,0,2,13468,14,2026-2027,,Ligue 2
+60628,10,Kévin,Dijon FCO,FC Sochaux-Montbéliard,2,0,13469,14,2026-2027,,Ligue 2
+60629,10,Kévin,USL Dunkerque,Red Star FC 93,1,1,13470,14,2026-2027,,Ligue 2
+60630,10,Kévin,Grenoble Foot 38,En Avant de Guingamp,2,1,13471,14,2026-2027,,Ligue 2
+60631,10,Kévin,Montpellier HSC,FC Nantes,0,1,13472,14,2026-2027,,Ligue 2
+60632,10,Kévin,Rodez Aveyron Football,Stade de Reims,1,1,13473,14,2026-2027,,Ligue 2
+60633,10,Kévin,AS Saint-Etienne,AS Nancy Lorraine,2,1,13474,14,2026-2027,,Ligue 2
+60634,10,Kévin,RC Lens,Le Havre AC,3,0,13171,13,2026-2027,,Ligue 1
+60635,10,Kévin,Lille OSC,AJ Auxerre,2,0,13172,13,2026-2027,,Ligue 1
+60636,10,Kévin,Olympique de Marseille,OGC Nice,1,1,13173,13,2026-2027,,Ligue 1
+60637,10,Kévin,AS Monaco,Angers SCO,2,1,13174,13,2026-2027,,Ligue 1
+60638,10,Kévin,Paris FC,Le Mans FC,2,0,13175,13,2026-2027,,Ligue 1
+60639,10,Kévin,RC Strasbourg Alsace,FC Lorient,0,2,13176,13,2026-2027,,Ligue 1
+60640,10,Kévin,Toulouse FC,Paris Saint Germain,1,1,13177,13,2026-2027,,Ligue 1
+60641,10,Kévin,ESTAC Troyes,Olympique Lyonnais,1,1,13178,13,2026-2027,,Ligue 1
+60642,10,Kévin,Stade Rennais,Stade Brestois 29,1,1,13667,13,2026-2027,,Ligue 1
+60643,10,Kévin,Viking FK,Feyenoord Rotterdam,1,2,13779,6,2026-2027,,Ligue des Champions
+60644,10,Kévin,Villarreal CF,Sabah Futbol Klubu,3,0,13780,6,2026-2027,,Ligue des Champions
+60645,10,Kévin,AEK Athènes,Galatasaray SK,1,1,13781,6,2026-2027,,Ligue des Champions
+60646,10,Kévin,AS Rome,Sporting CP,2,1,13782,6,2026-2027,,Ligue des Champions
+60647,10,Kévin,Aston Villa FC,Paris Saint Germain,1,2,13783,6,2026-2027,,Ligue des Champions
+60648,10,Kévin,FC Barcelone,Manchester City FC,2,1,13784,6,2026-2027,,Ligue des Champions
+60649,10,Kévin,FC Bayern Munich,Slavia Prague,3,0,13785,6,2026-2027,,Ligue des Champions
+60650,10,Kévin,Manchester United FC,RB Leipzig,1,2,13786,6,2026-2027,,Ligue des Champions
+60651,10,Kévin,SSC Naples,Club Brugge KV,2,1,13787,6,2026-2027,,Ligue des Champions
+60652,10,Kévin,Real Betis Balompié,Como 1907,1,2,13788,6,2026-2027,,Ligue des Champions
+60653,10,Kévin,ŠK Slovan Bratislava,Shakhtar Donetsk,0,2,13789,6,2026-2027,,Ligue des Champions
+60654,10,Kévin,Arsenal FC,Real Madrid CF,1,1,13790,6,2026-2027,,Ligue des Champions
+60655,10,Kévin,Borussia Dortmund,Inter Milan,1,2,13791,6,2026-2027,,Ligue des Champions
+60656,10,Kévin,Linzer Athletik-Sport-Klub,Fenerbahçe SK,1,2,13792,6,2026-2027,,Ligue des Champions
+60657,10,Kévin,RC Lens,FK Bodo/Glimt,2,1,13793,6,2026-2027,,Ligue des Champions
+60658,10,Kévin,Liverpool FC,FC Porto,2,0,13794,6,2026-2027,,Ligue des Champions
+60659,10,Kévin,PSV Eindhoven,Club Atlético de Madrid,1,2,13795,6,2026-2027,,Ligue des Champions
+60660,10,Kévin,VfB Stuttgart,Lille OSC,2,1,13796,6,2026-2027,,Ligue des Champions
+60661,10,Kévin,AZ Alkmaar,SK Sturm Graz,2,1,13933,6,2026-2027,,Ligue Europa
+60662,10,Kévin,RSC Anderlecht,TSG 1899 Hoffenheim,1,2,13934,6,2026-2027,,Ligue Europa
+60663,10,Kévin,FC Ararat-Armenia,NEC Nimègue,1,2,13935,6,2026-2027,,Ligue Europa
+60664,10,Kévin,Hapoël Beer-Sheva FC,Juventus FC,1,2,13936,6,2026-2027,,Ligue Europa
+60665,10,Kévin,Jagiellonia Bialystok,Crystal Palace FC,1,2,13937,6,2026-2027,,Ligue Europa
+60666,10,Kévin,Olympique de Marseille,Real Club Celta de Vigo,2,1,13938,6,2026-2027,,Ligue Europa
+60667,10,Kévin,Omónia Nicosie,Celtic FC,2,1,13939,6,2026-2027,,Ligue Europa
+60668,10,Kévin,Stade Rennais,GNK Dinamo Zagreb,1,2,13940,6,2026-2027,,Ligue Europa
+60669,10,Kévin,AC Milan,Sunderland AFC,1,1,13941,6,2026-2027,,Ligue Europa
+60670,10,Kévin,Bayer 04 Leverkusen,Besiktas JK,2,1,13942,6,2026-2027,,Ligue Europa
+60671,10,Kévin,SL Benfica,OFI Crète,3,1,13943,6,2026-2027,,Ligue Europa
+60672,10,Kévin,AFC Bournemouth,FC Viktoria Plzen,2,1,13944,6,2026-2027,,Ligue Europa
+60673,10,Kévin,Lech Poznan,Ferencváros TC,1,2,13945,6,2026-2027,,Ligue Europa
+60674,10,Kévin,PFK Levski Sofia,Lillestrom SK,2,1,13946,6,2026-2027,,Ligue Europa
+60675,10,Kévin,Olympique Lyonnais,Royal Union Saint-Gilloise,1,2,13947,6,2026-2027,,Ligue Europa
+60676,10,Kévin,Real Sociedad de Fútbol,SCU Torreense,2,0,13948,6,2026-2027,,Ligue Europa
+60677,10,Kévin,Red Bull Salzbourg,AC Sparta Prague,1,2,13949,6,2026-2027,,Ligue Europa
+60678,10,Kévin,NK Celje,Olympiakos,1,2,13989,6,2026-2027,,Ligue Europa
+60679,15,Matthieu,RC Lens,Le Havre AC,3,0,13171,13,2026-2027,,Ligue 1
+60680,15,Matthieu,Lille OSC,AJ Auxerre,3,0,13172,13,2026-2027,,Ligue 1
+60681,15,Matthieu,Olympique de Marseille,OGC Nice,1,2,13173,13,2026-2027,,Ligue 1
+60682,15,Matthieu,AS Monaco,Angers SCO,2,0,13174,13,2026-2027,,Ligue 1
+60683,15,Matthieu,Paris FC,Le Mans FC,2,1,13175,13,2026-2027,,Ligue 1
+60684,15,Matthieu,RC Strasbourg Alsace,FC Lorient,3,0,13176,13,2026-2027,,Ligue 1
+60685,15,Matthieu,Toulouse FC,Paris Saint Germain,0,2,13177,13,2026-2027,,Ligue 1
+60686,15,Matthieu,ESTAC Troyes,Olympique Lyonnais,0,2,13178,13,2026-2027,,Ligue 1
+60687,15,Matthieu,Stade Rennais,Stade Brestois 29,0,1,13667,13,2026-2027,,Ligue 1
+60688,15,Matthieu,FC Annecy,Stade Lavallois Mayenne FC,2,0,13466,14,2026-2027,,Ligue 2
+60689,15,Matthieu,US Boulogne Côte d'Opale,Pau FC,0,2,13467,14,2026-2027,,Ligue 2
+60690,15,Matthieu,Clermont Foot 63,FC Metz,0,2,13468,14,2026-2027,,Ligue 2
+60691,15,Matthieu,Dijon FCO,FC Sochaux-Montbéliard,2,1,13469,14,2026-2027,,Ligue 2
+60692,15,Matthieu,USL Dunkerque,Red Star FC 93,2,0,13470,14,2026-2027,,Ligue 2
+60693,15,Matthieu,Grenoble Foot 38,En Avant de Guingamp,0,0,13471,14,2026-2027,,Ligue 2
+60694,15,Matthieu,Montpellier HSC,FC Nantes,1,0,13472,14,2026-2027,,Ligue 2
+60695,15,Matthieu,Rodez Aveyron Football,Stade de Reims,0,2,13473,14,2026-2027,,Ligue 2
+60696,15,Matthieu,AS Saint-Etienne,AS Nancy Lorraine,1,1,13474,14,2026-2027,,Ligue 2
