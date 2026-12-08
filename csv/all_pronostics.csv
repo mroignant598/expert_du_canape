@@ -58408,3 +58408,66 @@ id,participant_id,participant_nom,equipe_domicile,equipe_exterieure,score_domici
 60721,18,Pierre,Toulouse FC,Paris Saint Germain,0,1,13177,13,2026-2027,,Ligue 1
 60722,18,Pierre,ESTAC Troyes,Olympique Lyonnais,0,0,13178,13,2026-2027,,Ligue 1
 60723,18,Pierre,Stade Rennais,Stade Brestois 29,0,0,13667,13,2026-2027,,Ligue 1
+60724,39,Roméo,Viking FK,Feyenoord Rotterdam,0,2,13779,6,2026-2027,,Ligue des Champions
+60725,39,Roméo,Villarreal CF,Sabah Futbol Klubu,1,0,13780,6,2026-2027,,Ligue des Champions
+60726,39,Roméo,AEK Athènes,Galatasaray SK,0,2,13781,6,2026-2027,,Ligue des Champions
+60727,39,Roméo,AS Rome,Sporting CP,0,3,13782,6,2026-2027,,Ligue des Champions
+60728,39,Roméo,Aston Villa FC,Paris Saint Germain,0,4,13783,6,2026-2027,,Ligue des Champions
+60729,39,Roméo,FC Barcelone,Manchester City FC,3,1,13784,6,2026-2027,,Ligue des Champions
+60730,39,Roméo,FC Bayern Munich,Slavia Prague,6,0,13785,6,2026-2027,,Ligue des Champions
+60731,39,Roméo,Manchester United FC,RB Leipzig,1,0,13786,6,2026-2027,,Ligue des Champions
+60732,39,Roméo,SSC Naples,Club Brugge KV,3,0,13787,6,2026-2027,,Ligue des Champions
+60733,39,Roméo,Real Betis Balompié,Como 1907,0,2,13788,6,2026-2027,,Ligue des Champions
+60734,39,Roméo,ŠK Slovan Bratislava,Shakhtar Donetsk,1,0,13789,6,2026-2027,,Ligue des Champions
+60735,39,Roméo,Arsenal FC,Real Madrid CF,0,4,13790,6,2026-2027,,Ligue des Champions
+60736,39,Roméo,Borussia Dortmund,Inter Milan,0,2,13791,6,2026-2027,,Ligue des Champions
+60737,39,Roméo,Linzer Athletik-Sport-Klub,Fenerbahçe SK,0,1,13792,6,2026-2027,,Ligue des Champions
+60738,39,Roméo,RC Lens,FK Bodo/Glimt,2,0,13793,6,2026-2027,,Ligue des Champions
+60739,39,Roméo,Liverpool FC,FC Porto,0,2,13794,6,2026-2027,,Ligue des Champions
+60740,39,Roméo,PSV Eindhoven,Club Atlético de Madrid,0,1,13795,6,2026-2027,,Ligue des Champions
+60741,39,Roméo,VfB Stuttgart,Lille OSC,0,3,13796,6,2026-2027,,Ligue des Champions
+60742,15,Matthieu,Viking FK,Feyenoord Rotterdam,2,1,13779,6,2026-2027,,Ligue des Champions
+60743,15,Matthieu,Villarreal CF,Sabah Futbol Klubu,3,0,13780,6,2026-2027,,Ligue des Champions
+60744,15,Matthieu,AEK Athènes,Galatasaray SK,1,2,13781,6,2026-2027,,Ligue des Champions
+60745,15,Matthieu,AS Rome,Sporting CP,2,0,13782,6,2026-2027,,Ligue des Champions
+60746,15,Matthieu,Aston Villa FC,Paris Saint Germain,2,1,13783,6,2026-2027,,Ligue des Champions
+60747,15,Matthieu,FC Barcelone,Manchester City FC,3,0,13784,6,2026-2027,,Ligue des Champions
+60748,15,Matthieu,FC Bayern Munich,Slavia Prague,4,0,13785,6,2026-2027,,Ligue des Champions
+60749,15,Matthieu,Manchester United FC,RB Leipzig,0,2,13786,6,2026-2027,,Ligue des Champions
+60750,15,Matthieu,SSC Naples,Club Brugge KV,2,1,13787,6,2026-2027,,Ligue des Champions
+60751,15,Matthieu,Real Betis Balompié,Como 1907,0,2,13788,6,2026-2027,,Ligue des Champions
+60752,15,Matthieu,ŠK Slovan Bratislava,Shakhtar Donetsk,0,2,13789,6,2026-2027,,Ligue des Champions
+60753,15,Matthieu,Arsenal FC,Real Madrid CF,2,1,13790,6,2026-2027,,Ligue des Champions
+60754,15,Matthieu,Borussia Dortmund,Inter Milan,0,1,13791,6,2026-2027,,Ligue des Champions
+60755,15,Matthieu,Linzer Athletik-Sport-Klub,Fenerbahçe SK,0,2,13792,6,2026-2027,,Ligue des Champions
+60756,15,Matthieu,RC Lens,FK Bodo/Glimt,0,2,13793,6,2026-2027,,Ligue des Champions
+60757,15,Matthieu,Liverpool FC,FC Porto,2,1,13794,6,2026-2027,,Ligue des Champions
+60758,15,Matthieu,PSV Eindhoven,Club Atlético de Madrid,0,2,13795,6,2026-2027,,Ligue des Champions
+60759,15,Matthieu,VfB Stuttgart,Lille OSC,2,1,13796,6,2026-2027,,Ligue des Champions
+60760,15,Matthieu,AZ Alkmaar,SK Sturm Graz,2,0,13933,6,2026-2027,,Ligue Europa
+60761,15,Matthieu,RSC Anderlecht,TSG 1899 Hoffenheim,2,0,13934,6,2026-2027,,Ligue Europa
+60762,15,Matthieu,FC Ararat-Armenia,NEC Nimègue,0,2,13935,6,2026-2027,,Ligue Europa
+60763,15,Matthieu,Hapoël Beer-Sheva FC,Juventus FC,0,3,13936,6,2026-2027,,Ligue Europa
+60764,15,Matthieu,Jagiellonia Bialystok,Crystal Palace FC,0,3,13937,6,2026-2027,,Ligue Europa
+60765,15,Matthieu,Olympique de Marseille,Real Club Celta de Vigo,2,1,13938,6,2026-2027,,Ligue Europa
+60766,15,Matthieu,Omónia Nicosie,Celtic FC,0,2,13939,6,2026-2027,,Ligue Europa
+60767,15,Matthieu,Stade Rennais,GNK Dinamo Zagreb,2,0,13940,6,2026-2027,,Ligue Europa
+60768,15,Matthieu,AC Milan,Sunderland AFC,0,2,13941,6,2026-2027,,Ligue Europa
+60769,15,Matthieu,Bayer 04 Leverkusen,Besiktas JK,2,1,13942,6,2026-2027,,Ligue Europa
+60770,15,Matthieu,SL Benfica,OFI Crète,3,0,13943,6,2026-2027,,Ligue Europa
+60771,15,Matthieu,AFC Bournemouth,FC Viktoria Plzen,3,0,13944,6,2026-2027,,Ligue Europa
+60772,15,Matthieu,Lech Poznan,Ferencváros TC,2,1,13945,6,2026-2027,,Ligue Europa
+60773,15,Matthieu,PFK Levski Sofia,Lillestrom SK,2,1,13946,6,2026-2027,,Ligue Europa
+60774,15,Matthieu,Olympique Lyonnais,Royal Union Saint-Gilloise,0,1,13947,6,2026-2027,,Ligue Europa
+60775,15,Matthieu,Real Sociedad de Fútbol,SCU Torreense,2,0,13948,6,2026-2027,,Ligue Europa
+60776,15,Matthieu,Red Bull Salzbourg,AC Sparta Prague,2,1,13949,6,2026-2027,,Ligue Europa
+60777,15,Matthieu,NK Celje,Olympiakos,0,2,13989,6,2026-2027,,Ligue Europa
+60778,5,Cédric,RC Lens,Le Havre AC,1,0,13171,13,2026-2027,,Ligue 1
+60779,5,Cédric,Lille OSC,AJ Auxerre,1,0,13172,13,2026-2027,,Ligue 1
+60780,5,Cédric,Olympique de Marseille,OGC Nice,0,1,13173,13,2026-2027,,Ligue 1
+60781,5,Cédric,AS Monaco,Angers SCO,0,1,13174,13,2026-2027,,Ligue 1
+60782,5,Cédric,Paris FC,Le Mans FC,1,0,13175,13,2026-2027,,Ligue 1
+60783,5,Cédric,RC Strasbourg Alsace,FC Lorient,1,0,13176,13,2026-2027,,Ligue 1
+60784,5,Cédric,Toulouse FC,Paris Saint Germain,1,0,13177,13,2026-2027,,Ligue 1
+60785,5,Cédric,ESTAC Troyes,Olympique Lyonnais,1,0,13178,13,2026-2027,,Ligue 1
+60786,5,Cédric,Stade Rennais,Stade Brestois 29,0,1,13667,13,2026-2027,,Ligue 1
