@@ -58534,3 +58534,12 @@ id,participant_id,participant_nom,equipe_domicile,equipe_exterieure,score_domici
 60847,18,Pierre,OGC Nice,RC Lens,0,0,13185,14,2026-2027,,Ligue 1
 60848,18,Pierre,Paris Saint Germain,Paris FC,0,0,13186,14,2026-2027,,Ligue 1
 60849,18,Pierre,Stade Rennais,AS Monaco,0,0,13668,14,2026-2027,,Ligue 1
+60850,5,Cédric,Angers SCO,RC Strasbourg Alsace,0,1,13179,14,2026-2027,,Ligue 1
+60851,5,Cédric,AJ Auxerre,Toulouse FC,1,0,13180,14,2026-2027,,Ligue 1
+60852,5,Cédric,Stade Brestois 29,ESTAC Troyes,1,0,13181,14,2026-2027,,Ligue 1
+60853,5,Cédric,Le Havre AC,Le Mans FC,0,1,13182,14,2026-2027,,Ligue 1
+60854,5,Cédric,FC Lorient,Lille OSC,0,1,13183,14,2026-2027,,Ligue 1
+60855,5,Cédric,Olympique Lyonnais,Olympique de Marseille,1,0,13184,14,2026-2027,,Ligue 1
+60856,5,Cédric,OGC Nice,RC Lens,1,0,13185,14,2026-2027,,Ligue 1
+60857,5,Cédric,Paris Saint Germain,Paris FC,0,1,13186,14,2026-2027,,Ligue 1
+60858,5,Cédric,Stade Rennais,AS Monaco,0,1,13668,14,2026-2027,,Ligue 1

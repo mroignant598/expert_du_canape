@@ -10679,7 +10679,7 @@ match_id,saison_id,saison,code_saison,competition,date,journee,equipe_domicile_i
 13480,63,2026-2027,L2_26-27,Ligue 2,2026-12-11,15,194,FC Nantes,155,FC Annecy,2.0,2.0,1.54,3.78,4.9,,,,,,,
 13481,63,2026-2027,L2_26-27,Ligue 2,2026-12-11,15,338,Pau FC,52,AS Saint-Etienne,3.0,3.0,3.93,3.23,1.8,,,,,,,
 13482,63,2026-2027,L2_26-27,Ligue 2,2026-12-11,15,362,Red Star FC 93,260,Grenoble Foot 38,1.0,0.0,1.61,3.5,4.65,,,,,,,
-13483,63,2026-2027,L2_26-27,Ligue 2,2026-12-11,15,213,FC Sochaux-Montbéliard,314,Montpellier HSC,,,,,,,,,,,,
+13483,63,2026-2027,L2_26-27,Ligue 2,2026-12-11,15,213,FC Sochaux-Montbéliard,314,Montpellier HSC,0.0,0.0,3.75,3.1,1.88,,,,,,,
 13484,63,2026-2027,L2_26-27,Ligue 2,2027-01-02,16,155,FC Annecy,52,AS Saint-Etienne,,,,,,,,,,,,
 13485,63,2026-2027,L2_26-27,Ligue 2,2027-01-02,16,108,Clermont Foot 63,338,Pau FC,,,,,,,,,,,,
 13486,63,2026-2027,L2_26-27,Ligue 2,2027-01-02,16,128,Dijon FCO,194,FC Nantes,,,,,,,,,,,,
